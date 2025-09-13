@@ -22,8 +22,8 @@ function App() {
       <Navbar/>
 
       <Hero/>
-      <Projects/>
       <About/>
+      <Projects/>
       <Experience/>
       <Contact/>
 

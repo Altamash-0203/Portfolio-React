@@ -14,15 +14,15 @@ const staggerContainer = {
 
 export const About = () => {
   const skills = {
-    Languages: ["Python", "JavaScript", "C++", "HTML5", "CSS3"],
+    Languages: [ "JavaScript", "HTML5", "CSS3"],
     "Libraries & Frameworks": [
-      "Scikit-Learn",
-      "OpenCV",
-      "NumPy",
-      "Pandas",
-      "XGBoost",
+      "React.js",
+      "Redux",
+      "Tailwind",
+      "Bootstrap",
+      "Vite",
     ],
-    Tools: ["Git", "Figma"],
+    Tools: ["Git", "Github","Vs Code", "Firebase","Postman"],
   };
 
   return (
@@ -47,18 +47,19 @@ export const About = () => {
 
         <motion.div className="about-content" variants={fadeInUp}>
           <p>
-            I am a B.Tech student at NIT Srinagar with experience in machine
-            learning, computer vision, and web development. Proficient in
-            Python, Scikit-Learn, OpenCV, and JavaScript, I have applied these
-            skills to projects in predictive modeling, pose estimation, and
-            front-end development.
-          </p>
-          <p>
-            My goal is to leverage my technical expertise to deliver impactful
-            and innovative solutions in AI and software engineering. I am always
-            eager to take on new challenges and contribute to meaningful
-            projects.
-          </p>
+  I am a BCA graduate with hands-on experience in front-end
+   development and a growing knowledge of backend technologies. 
+   Skilled in React.js, Redux, JavaScript, HTML, CSS, Firebase,
+    and Tailwind CSS, focusing on interactive, responsive, and user-friendly web applications.
+</p>
+<p>
+  My goal is to leverage my technical skills and problem-solving
+   abilities to create scalable and impactful web solutions.
+    I am eager to take on new challenges, learn continuously,
+     and contribute to meaningful projects in web development
+      and full-stack engineering.
+</p>
+
         </motion.div>
       </div>
 

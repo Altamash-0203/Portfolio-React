@@ -42,7 +42,7 @@ export const Projects = () => {
 
        
         <a
-          href="https://github.com/solar-node/Human-Activity-Recognition"
+          href="https://fundbook-easy-fundraising.netlify.app/"
           target="_blank"
           rel="noopener noreferrer"
           className="project-link"
@@ -55,19 +55,19 @@ export const Projects = () => {
             <motion.div
               className="project-image"
               style={{
-                backgroundImage: "url('Assets/Banner.png')",
+                backgroundImage: "url(Assets/FundBookLogo.png)",
               }}
               whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
             />
-            <h3>Human Activity Predictor</h3>
+            <h3>Fundbook Crowdfunding Platform</h3>
             <p>
-              It predicts the acitvity of a person from the built in phone
-              sensors. The model is 94.16% accurate in its predictions.
+             A web application where users can raise campaigns, 
+             collect funds, comment, and see live donor updates.
             </p>
             <div className="project-tech">
-              <span>XGBoost</span>
-              <span>Fast API</span>
-              <span>PCA</span>
+              <span>React</span>
+              <span>Firebase</span>
+              <span>Tailwind css</span>
             </div>
           </motion.div>
         </a>
@@ -75,7 +75,7 @@ export const Projects = () => {
 
 
         <a
-          href="https://github.com/solar-node/Heart-Disease-Prediction"
+          href="https://book-donalds.netlify.app/"
           target="_blank"
           rel="noopener noreferrer"
           className="project-link"
@@ -88,18 +88,19 @@ export const Projects = () => {
             <motion.div
               className="project-image"
               style={{
-                backgroundImage: "url('Assets/heart-disease-predictor.webp')",
+                backgroundImage: "url('Assets/club-logo.png')",
               }}
               whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
             />
-            <h3>Heart disease Predictor</h3>
+            <h3>BookDonals – Book Club Platform</h3>
             <p>
-              A machine learning model to predict the likelihood of heart disease in patients, achieving an accuracy of 88.52%.
+              A platform where users can explore top books, 
+              join or create book clubs, and chat with members.
             </p>
             <div className="project-tech">
-              <span>Random Forest</span>
-              <span>Scikit-learn</span>
-              <span>Pandas</span>
+              <span>React</span>
+              <span>Firebase</span>
+              <span>Tailwind css</span>
             </div>
           </motion.div>
         </a>
@@ -108,7 +109,7 @@ export const Projects = () => {
 
 
         <a
-          href="https://github.com/solar-node/ML/blob/main/ColorDetection.py"
+          href="https://the-creation-buzz.netlify.app/"
           target="_blank"
           rel="noopener noreferrer"
           className="project-link"
@@ -121,18 +122,52 @@ export const Projects = () => {
             <motion.div
               className="project-image"
               style={{
-                backgroundImage: "url('Assets/color-detection.png')",
+                backgroundImage: "url('Assets/home.png')",
               }}
               whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
             />
-            <h3>Real-Time Color Detection</h3>
+            <h3>Creation Buzz – Social Media Content Scheduler</h3>
             <p>
-               Uses OpenCV to detect and track specific colors from a live webcam feed, drawing a bounding box around in real-time.
+               A web app where users can create and schedule posts, 
+               publish a single photo to multiple social media accounts
             </p>
             <div className="project-tech">
-              <span>OpenCV</span>
-              <span>Pillow</span>
-              <span>Numpy</span>
+              <span>Html</span>
+              <span>Css</span>
+              <span>Javascript</span>
+              <span>Firebase</span>
+            </div>
+          </motion.div>
+        </a>
+
+        <a
+          href="https://movie-info-webapp.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="project-link"
+        >
+          <motion.div
+            className="project-card"
+            variants={fadeInUp}
+            whileHover={{ y: -10, transition: { duration: 0.2 } }}
+          >
+            <motion.div
+              className="project-image"
+              style={{
+                backgroundImage: "url('Assets/Screenshot 2025-09-13 170749.png')",
+              }}
+              whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
+            />
+            <h3>Movie Information Web App</h3>
+            <p>
+              A dynamic web application that allows users to search 
+              for movies and view real-time information using the OMDb API.
+            </p>
+            <div className="project-tech">
+              <span>Html</span>
+              <span>Css</span>
+              <span>Javascript</span>
+              <span>API</span>
             </div>
           </motion.div>
         </a>

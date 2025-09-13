@@ -1,24 +1,27 @@
 import { motion } from "framer-motion";
 
 const timelineData = [
+{
+  role: "Full-Stack Web Development (Learning)",
+  company: "Masai School",
+  date: "2025 – Present",
+ description: "Learned HTML, CSS, JavaScript, and React.js by building real-world projects, and currently learning backend development with Node.js and MongoDB."
+},
+ {
+  role: "Bachelor of Computer Applications (BCA)",
+  company: "Swami Ramteerth Marathwada University, Nanded",
+  date: "2022 – 2025",
+  description: "Studied the basics of programming languages (C, C++, Python) and gained a strong theoretical foundation in computer science concepts including databases, operating systems, and networking."
+}
+
+,
   {
-    role: "ML Research Intern",
-    company: "Indian Institute of Science (IISc), Bangalore ",
-    date: "Dec 2024 - Feb 2025",
-    description: " Contributed to 'Kreeda', an AI-based Yoga platform, by training YOLO models for pose estimation and curating a specialized dataset. Also co-authored a review paper on Self-Supervised Learning.",
-  },
-  {
-    role: "Machine Learning Specialization",
-    company: " Coursera (DeepLearning.AI & Stanford)",
-    date: " Oct 2024 - Feb 2025",
-    description: "Completed a hands-on specialization covering supervised, unsupervised, and reinforcement learning. Built and evaluated models using NumPy and Scikit-learn.",
-  },
-  {
-    role: "B.Tech ",
-    company: "National Institute of Technology, Srinagar ",
-    date: "2023 - 2027",
-    description: "Pursuing a comprehensive engineering curriculum, currently maintaining a 7.7 CGPA while developing a strong foundation in Machine Learning and problem-solving. ",
-  },
+  role: "12th – Science",
+  company: "Shivaji College, Udgir",
+  date: "2021 – 2022",
+  description: "Completed Higher Secondary Education in Science with 73%, building a strong base in logical thinking and analytical skills."
+}
+,
 ];
 
 export const Experience = () => {
@@ -31,7 +34,7 @@ export const Experience = () => {
       viewport={{ once: true }}
       transition={{ duration: 0.6 }}
     >
-      <h2>Experience & Education</h2>
+      <h2>Education</h2>
       <div className="timeline">
         {timelineData.map((item, index) => (
           <motion.div

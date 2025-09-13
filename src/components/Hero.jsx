@@ -56,7 +56,7 @@ export const Hero = () => {
 
           <motion.div className="cta-buttons" variants={staggerContainer}>
             <motion.a
-              href="https://drive.google.com/file/d/1gLjIueLOH8wbsvLxYNrLjtD0gyVD0TTn/view?usp=sharing"
+              href="https://drive.google.com/file/d/1S_bgPeOxOKl-Uwz-tjZ2TH6-1TPq_oL4/view?usp=sharing"
               className="cta-primary"
               target="_blank"
               rel="noopener noreferrer"
@@ -80,15 +80,15 @@ export const Hero = () => {
              className="social-links" 
              variants={staggerContainer}
             >
-                <motion.a href="https://github.com/solar-node" target="_blank">
+                <motion.a href="https://github.com/Altamash-0203" target="_blank">
                     <i className="fab fa-github"></i>
                 </motion.a>
 
-                <motion.a href="https://www.linkedin.com/in/aditya-singh-solar-node/" target="_blank">
+                <motion.a href="https://www.linkedin.com/in/shaikh-altamash-200779287/" target="_blank">
                     <i className="fab fa-linkedin"></i>
                 </motion.a>
 
-                <motion.a href="mailto:2023nitsgr094@nitsri.ac.in" target="_blank">
+                <motion.a href="mailto:iamshaikh0203@gmail.com" target="_blank">
                    <i className="fa-solid fa-envelope"></i>
                 </motion.a>
           </motion.div>
@@ -115,24 +115,24 @@ export const Hero = () => {
                 marginBottom: 50,
               }}
             >
-              {`from fastapi import FastAPI
-from pydantic import BaseModel
-import joblib
-import pandas as pd 
-from typing import List
+              {`const express = require('express');
+const bodyParser = require('body-parser');
+const cors = require('cors');
+const app = express();
 
-# Initialize the FastAPI app
-app = FastAPI(title = "Human Activity Recognition API" )
+app.use(cors());
+app.use(bodyParser.json());
 
-# 2. Define the input data model using Pydantic
-class Features(BaseModel):
-    features: List[float] 
+const PORT = 5000;
 
-# Loading the saved components
-model = joblib.load("Models/HAR-model.pkl")
-pca = joblib.load("Models/pca.pkl")
-scaler = joblib.load("Models/scaler.pkl")
-label_encoder = joblib.load("Models/label_encoder.pkl")`}
+app.post('/predict', (req, res) => {
+  const features = req.body.features;
+  // Logic for prediction
+  res.json({ prediction: "example_result" });
+});
+
+app.listen(PORT, () => {
+  console.log(\`Server running on port \${PORT}`}
             </SyntaxHighlighter>
           </div>
 

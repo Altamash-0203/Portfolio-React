@@ -1,20 +1,10 @@
 import { motion } from "framer-motion";
-import emailjs from "@emailjs/browser";
 import { useState } from "react";
-
 
 const fadeInUp = {
   initial: { opacity: 0, y: 20 },
   animate: { opacity: 1, y: 0 },
   transition: { duration: 0.6 },
-};
-
-const staggerContainer = {
-  animate: {
-    transition: {
-      staggerChildren: 0.1,
-    },
-  },
 };
 
 export const Contact = () => {
@@ -49,33 +39,27 @@ export const Contact = () => {
       message: "",
     });
 
+    const form = e.target;
+    const formDataObj = new FormData(form);
+
     try {
-      await emailjs.send(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-        {
-          name: formData.name,
-          email: formData.email,
-          message: formData.message,
-        }
-      );
+      await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(formDataObj).toString(),
+      });
 
       setFormStatus({
         submitting: false,
         success: true,
-        error: false,
         message: "Message sent successfully!",
       });
 
-      setFormData({
-        name: "",
-        email: "",
-        message: "",
-      });
+      setFormData({ name: "", email: "", message: "" });
     } catch (error) {
+      console.error("Netlify form error:", error);
       setFormStatus({
         submitting: false,
-        success: false,
         error: true,
         message: "Failed to send message. Please try again.",
       });
@@ -101,13 +85,23 @@ export const Contact = () => {
       </motion.h2>
 
       <motion.div className="contact-content" variants={fadeInUp}>
-        <motion.form className="contact-form" onSubmit={handleSubmit}>
+        <motion.form
+          className="contact-form"
+          name="contact"
+          method="POST"
+          data-netlify="true"
+          onSubmit={handleSubmit}
+        >
+          {/* Hidden input for Netlify to recognize the form */}
+          <input type="hidden" name="form-name" value="contact" />
+
           <motion.input
             type="text"
             name="name"
             placeholder="Your Name..."
             required
             whileFocus={{ scale: 1.02 }}
+            value={formData.name}
             onChange={handleInputChange}
           />
           <motion.input
@@ -116,6 +110,7 @@ export const Contact = () => {
             placeholder="Your Email..."
             required
             whileFocus={{ scale: 1.02 }}
+            value={formData.email}
             onChange={handleInputChange}
           />
           <motion.textarea
@@ -123,6 +118,7 @@ export const Contact = () => {
             placeholder="Your Message..."
             required
             whileFocus={{ scale: 1.02 }}
+            value={formData.message}
             onChange={handleInputChange}
           />
 
@@ -140,7 +136,7 @@ export const Contact = () => {
             <motion.div
               className={`form-status ${
                 formStatus.success ? "success" : "error"
-              } `}
+              }`}
             >
               {formStatus.message}
             </motion.div>
